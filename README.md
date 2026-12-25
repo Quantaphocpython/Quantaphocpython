@@ -11,6 +11,3 @@ Passionate about building systems that feel effortless to use while staying robu
 
 Still learning every day, still improving my craft, and still pushing projects from concept to reality.
 
-##
-
-
